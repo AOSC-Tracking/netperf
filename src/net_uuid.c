@@ -43,6 +43,8 @@
 #define snprintf _snprintf
 #else
 
+#include <unistd.h>
+
 #if HAVE_SYS_TYPES_H
 #include <sys/types.h>
 #else
